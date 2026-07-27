@@ -1,0 +1,30 @@
+{
+  "buildCommand": "pip install -r requirements.txt",
+  "devCommand": "python main.py",
+  "installCommand": "pip install -r requirements.txt",
+  "framework": "other",
+  "functions": {
+    "main.py": {
+      "runtime": "python3.11"
+    },
+    "api/index.py": {
+      "runtime": "python3.11"
+    }
+  },
+  "env": {
+    "COHERE_API_KEY": "@COHERE_API_KEY",
+    "ENVIRONMENT": "production",
+    "DEBUG": "false"
+  },
+  "headers": [
+    {
+      "source": "/api/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

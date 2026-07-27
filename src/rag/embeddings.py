@@ -5,7 +5,7 @@ Uses Cohere API for text vectorization.
 
 from typing import List, Union
 import cohere
-from ..config import settings
+from src.config import settings
 
 
 class EmbeddingsManager:
